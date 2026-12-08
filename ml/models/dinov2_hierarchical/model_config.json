@@ -1,0 +1,172 @@
+{
+  "name": "My Custom Model: DINOv2 ViT-L/14 Hierarchical",
+  "display_name": "\u2b50 My Model: DINOv2 ViT-L/14 (Hierarchical 518px)",
+  "is_user_model": true,
+  "tag": "MY MODEL",
+  "model_type": "dinov2_hierarchical",
+  "backbone": "dinov2_vitl14",
+  "checkpoint": "hierarchical_heads.pt",
+  "classes_file": "class_names.json",
+  "input_size": 518,
+  "feature_dim": 1024,
+  "energy_threshold": -2.5,
+  "confidence_threshold": 0.6,
+  "margin_threshold": 0.1,
+  "num_crops": 24,
+  "crops": [
+    "Apple",
+    "Banana",
+    "Blueberry",
+    "Cauliflower",
+    "Cherry",
+    "Chilli",
+    "Cotton",
+    "Grape",
+    "Groundnut",
+    "Maize",
+    "Mango",
+    "Orange",
+    "Peach",
+    "Pepper",
+    "Potato",
+    "Raspberry",
+    "Rice",
+    "Soybean",
+    "Squash",
+    "Strawberry",
+    "Sugarcane",
+    "Tomato",
+    "Wheat",
+    "__non_crop__"
+  ],
+  "crop_disease_map": {
+    "Cotton": [
+      "Bacterial_Blight",
+      "Healthy"
+    ],
+    "__non_crop__": [
+      "__not_a_leaf__"
+    ],
+    "Groundnut": [
+      "Early_Leaf_Spot",
+      "Healthy",
+      "Late_Leaf_Spot",
+      "Rosette",
+      "Rust"
+    ],
+    "Rice": [
+      "Bacterial_Blight",
+      "Blast",
+      "Brown_Spot",
+      "Healthy",
+      "Tungro"
+    ],
+    "Sugarcane": [
+      "Bacterial_Blight",
+      "Healthy",
+      "Mosaic",
+      "Red_Rot",
+      "Rust",
+      "Yellow_Leaf"
+    ],
+    "Wheat": [
+      "Brown_Rust",
+      "Healthy",
+      "Stem_Rust",
+      "Yellow_Rust"
+    ],
+    "Apple": [
+      "Apple_Scab",
+      "Black_Rot",
+      "Cedar_Apple_Rust",
+      "Healthy"
+    ],
+    "Pepper": [
+      "Bacterial_Spot",
+      "Healthy"
+    ],
+    "Blueberry": [
+      "Healthy"
+    ],
+    "Cherry": [
+      "Healthy",
+      "Powdery_Mildew"
+    ],
+    "Maize": [
+      "Common_Rust",
+      "Gray_Leaf_Spot",
+      "Healthy",
+      "Northern_Leaf_Blight"
+    ],
+    "Grape": [
+      "Black_Rot",
+      "Esca_Black_Measles",
+      "Healthy",
+      "Leaf_Blight"
+    ],
+    "Peach": [
+      "Bacterial_Spot",
+      "Healthy"
+    ],
+    "Potato": [
+      "Early_Blight",
+      "Healthy",
+      "Late_Blight"
+    ],
+    "Raspberry": [
+      "Healthy"
+    ],
+    "Soybean": [
+      "Healthy"
+    ],
+    "Squash": [
+      "Powdery_Mildew"
+    ],
+    "Strawberry": [
+      "Healthy",
+      "Leaf_Scorch"
+    ],
+    "Tomato": [
+      "Bacterial_Spot",
+      "Early_Blight",
+      "Healthy",
+      "Late_Blight",
+      "Leaf_Mold",
+      "Mosaic_Virus",
+      "Septoria_Leaf_Spot",
+      "Spider_Mites",
+      "Target_Spot",
+      "Yellow_Leaf_Curl_Virus"
+    ],
+    "Mango": [
+      "Anthracnose",
+      "Bacterial_Canker",
+      "Cutting_Weevil",
+      "Die_Back",
+      "Gall_Midge",
+      "Healthy",
+      "Powdery_Mildew",
+      "Sooty_Mould"
+    ],
+    "Orange": [
+      "Citrus_Greening"
+    ],
+    "Cauliflower": [
+      "Alternaria_Leaf_Spot",
+      "Bacterial_Soft_Rot",
+      "Black_Rot",
+      "Downy_Mildew",
+      "White_Rust"
+    ],
+    "Banana": [
+      "Cordana",
+      "Healthy",
+      "Pestalotiopsis",
+      "Sigatoka"
+    ],
+    "Chilli": [
+      "Healthy",
+      "Leaf_Curl"
+    ]
+  }
+}
